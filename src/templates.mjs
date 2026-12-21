@@ -288,14 +288,34 @@ export function renderHome({ lang, site, apps, outFile }) {
 
   const cards = apps.map((app) => appCard({ app, lang, site, ui, outFile })).join("\n      ");
 
+  // Hero: features the highlighted app (app.json "featured": true), falling
+  // back to the first app and finally to the generic site copy in i18n.
+  const featured = apps.find((a) => a.featured) || apps[0] || null;
+  const fc = featured ? featured.content[lang] ?? featured.content[def] : null;
+  const hero = {
+    name: featured ? featured.name : ui.heroEyebrow,
+    platform: featured ? (featured.platforms || []).join(" · ") : "",
+    icon: featured ? fileHref(outFile, `icons/${featured.icon}`) : "",
+    titleHtml: fc?.heroTitle ? esc(fc.heroTitle) : ui.heroTitle,
+    lead: fc?.heroLead || fc?.summary || ui.heroLead,
+    cta: fc?.heroCta || ui.heroCta,
+    href: featured
+      ? hrefBetween(outFile, route.app(lang, def, featured.slug))
+      : "#apps",
+  };
+
   const body = `<main id="main">
   <section class="hero">
     <div class="container hero__inner">
-      <p class="eyebrow eyebrow--pill">${icon("sparkle", 14)}<span>${esc(ui.heroEyebrow)}</span></p>
-      <h1 class="hero__title">${ui.heroTitle}</h1>
-      <p class="hero__lead">${esc(ui.heroLead)}</p>
+      <p class="eyebrow eyebrow--pill">
+        ${hero.icon ? `<img class="eyebrow__icon" src="${hero.icon}" alt="" width="18" height="18">` : icon("sparkle", 14)}
+        <span>${esc(hero.name)}</span>
+        ${hero.platform ? `<span class="eyebrow__sep" aria-hidden="true">·</span><span>${esc(hero.platform)}</span>` : ""}
+      </p>
+      <h1 class="hero__title">${hero.titleHtml}</h1>
+      <p class="hero__lead">${esc(hero.lead)}</p>
       <div class="hero__actions">
-        <a class="btn btn--primary btn--lg" href="#apps"><span>${esc(ui.heroCta)}</span>${icon("arrowDown", 17)}</a>
+        <a class="btn btn--primary btn--lg" href="${hero.href}"><span>${esc(hero.cta)}</span>${icon("arrowRight", 17)}</a>
         <a class="btn btn--ghost btn--lg" href="mailto:${email}">${icon("mail", 17)}<span>${esc(ui.heroSecondary)}</span></a>
       </div>
     </div>
@@ -339,7 +359,7 @@ export function renderHome({ lang, site, apps, outFile }) {
     outFile,
     apps,
     title: `${loc(site.name, lang, def)} — ${ui.siteTitle}`,
-    description: ui.heroLead,
+    description: hero.lead,
     body,
     bodyClass: "page-home",
     langLinks: languageLinks({

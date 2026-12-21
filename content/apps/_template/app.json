@@ -4,6 +4,7 @@
   "icon": "{{slug}}.svg",
   "platforms": ["iOS"],
   "status": "coming-soon",
+  "featured": false,
   "accent": "{{accent}}",
   "order": {{order}},
   "appStoreUrl": "",

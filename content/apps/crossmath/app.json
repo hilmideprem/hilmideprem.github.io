@@ -4,6 +4,7 @@
   "icon": "crossmath.svg",
   "platforms": ["iOS"],
   "status": "coming-soon",
+  "featured": true,
   "accent": "#3E54D3",
   "order": 1,
   "appStoreUrl": "",

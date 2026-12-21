@@ -88,7 +88,7 @@ Bu komut `content/apps/flow/` klasörünü `_template` içeriğinden oluşturur,
 
 Ardından:
 
-1. `content/apps/flow/en.json` ve `tr.json`: `tagline`, `summary`, `chips`, `docs` açıklamaları ve `highlights` (her biri `icon`, `title`, `text`).
+1. `content/apps/flow/en.json` ve `tr.json`: `tagline`, `summary`, `chips`, `docs` açıklamaları ve `highlights` (her biri `icon`, `title`, `text`). İsteğe bağlı olarak `heroTitle`, `heroLead`, `heroCta` ekleyin — ana sayfa hero'sunda o uygulama öne çıkarıldığında bu metinler kullanılır (bkz. aşağıdaki "Ana sayfa hero'su").
 2. `privacy.en.md`, `privacy.tr.md`, `terms.en.md`, `terms.tr.md`: içerikleri uygulamanın gerçek veri davranışına göre yazın. Şablon belgelerin başındaki "Template — replace before publishing" uyarısını silmeyi unutmayın.
 3. `app.json`: `accent` (marka rengi), `platforms`, `status` (`coming-soon` / `available`), `appStoreUrl`, `updated` tarihleri. Gerçek ikonunuzu `src/assets/icons/` klasörüne koyup `app.json` içindeki `icon` alanına dosya adını yazın.
 4. `npm run dev` ile kontrol edin.
@@ -104,6 +104,15 @@ Manuel alternatif: `content/apps/_template/` klasörünü `content/apps/<slug>/`
 | Kullanım Koşulları | `/apps/flow/terms/` | `/tr/apps/flow/terms/` |
 
 Ana sayfa, uygulama kartları, üst menü, alt bilgi, dil değiştirici, `sitemap.xml` ve `hreflang` bağlantıları otomatik güncellenir.
+
+### Ana sayfa hero'su
+
+Ana sayfanın üst bölümü tek bir uygulamayı öne çıkarır:
+
+- `app.json` içinde `"featured": true` olan uygulama kullanılır; hiçbiri işaretli değilse ilk uygulama seçilir.
+- Üst etiket: uygulamanın ikonu, adı ve platformu (örn. `CrossMath · iOS`).
+- Başlık, açıklama ve buton: o uygulamanın dil dosyasındaki `heroTitle`, `heroLead`, `heroCta` alanları. Boş bırakılırsa sırasıyla `tagline`, `summary` ve genel buton metni kullanılır; buton uygulama sayfasına gider.
+- Hiç uygulama yoksa `src/i18n.mjs` içindeki genel `hero*` metinleri gösterilir.
 
 ## Belge düzenleme
 

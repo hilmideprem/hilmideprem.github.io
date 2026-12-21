@@ -1,4 +1,7 @@
 {
+  "heroTitle": "Headline for the home page hero (shown when this app is featured).",
+  "heroLead": "One or two sentences shown under the hero headline.",
+  "heroCta": "Explore {{appName}}",
   "tagline": "One-line description of {{appName}}.",
   "summary": "Two or three sentences describing what {{appName}} does. This text appears on the app overview page and in app cards.",
   "chips": ["iOS", "Free"],

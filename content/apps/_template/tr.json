@@ -1,4 +1,7 @@
 {
+  "heroTitle": "Ana sayfa hero başlığı (bu uygulama öne çıkarıldıysa gösterilir).",
+  "heroLead": "Hero başlığının altında görünen bir-iki cümle.",
+  "heroCta": "{{appName}} uygulamasını keşfet",
   "tagline": "{{appName}} uygulamasının tek cümlelik tanıtımı.",
   "summary": "{{appName}} uygulamasının ne yaptığını anlatan iki-üç cümle. Bu metin uygulama genel bakış sayfasında ve uygulama kartlarında görünür.",
   "chips": ["iOS", "Ücretsiz"],

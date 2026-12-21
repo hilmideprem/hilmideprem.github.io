@@ -436,7 +436,19 @@ a.lang-switch__item:hover {
   padding: 7px 14px 7px 12px;
   border-radius: 999px;
   background: var(--accent-soft);
-  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+
+.eyebrow--pill .eyebrow__icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+}
+
+.eyebrow__sep {
+  opacity: 0.5;
 }
 
 .icon-tile {

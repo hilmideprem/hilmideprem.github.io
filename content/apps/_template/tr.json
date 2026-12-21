@@ -1,0 +1,26 @@
+{
+  "tagline": "{{appName}} uygulamasının tek cümlelik tanıtımı.",
+  "summary": "{{appName}} uygulamasının ne yaptığını anlatan iki-üç cümle. Bu metin uygulama genel bakış sayfasında ve uygulama kartlarında görünür.",
+  "chips": ["iOS", "Ücretsiz"],
+  "docs": {
+    "privacy": "Gizlilik politikasının neleri kapsadığının kısa açıklaması.",
+    "terms": "Kullanım koşullarının neleri kapsadığının kısa açıklaması."
+  },
+  "highlights": [
+    {
+      "icon": "device",
+      "title": "İlk önemli bilgi",
+      "text": "Kullanıcıların uygulama hakkında bilmesi gereken bir noktanın kısa açıklaması."
+    },
+    {
+      "icon": "shield",
+      "title": "İkinci önemli bilgi",
+      "text": "Bu maddeleri uygulamaya özel bilgilerle değiştirin."
+    },
+    {
+      "icon": "user",
+      "title": "Üçüncü önemli bilgi",
+      "text": "Kullanılabilir simgeler: device, user, play, chart, shield, wifi-off, lock, scale, file, clock, mail."
+    }
+  ]
+}

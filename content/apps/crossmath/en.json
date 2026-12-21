@@ -1,0 +1,41 @@
+{
+  "tagline": "A calm daily math crossword.",
+  "summary": "CrossMath is a free, offline arithmetic crossword for iOS. Each day a fresh puzzle is generated right on your device — no account, no server, no purchases. Just you, the numbers, and a streak worth protecting.",
+  "chips": ["iOS", "Free", "Rewarded ads", "No account"],
+  "docs": {
+    "privacy": "What stays on your device, how optional rewarded ads work, and the choices you control.",
+    "terms": "The rules for playing CrossMath, from rewarded ads to Apple's Standard EULA."
+  },
+  "highlights": [
+    {
+      "icon": "device",
+      "title": "Progress stays on your device",
+      "text": "Puzzles, stars, streaks and statistics are saved locally in the app's private storage."
+    },
+    {
+      "icon": "user",
+      "title": "No account, no sign-in",
+      "text": "Open the app and play. We never ask for your name, email, or phone number."
+    },
+    {
+      "icon": "play",
+      "title": "Powered by optional rewarded ads",
+      "text": "Hints and archive unlocks are earned by choosing to watch a short ad — never by paying."
+    },
+    {
+      "icon": "chart",
+      "title": "No developer analytics",
+      "text": "We don't run our own analytics or crash-reporting SDKs on top of the game."
+    },
+    {
+      "icon": "shield",
+      "title": "Tracking only with permission",
+      "text": "Your advertising identifier is used for personalized ads only if you allow it through iOS App Tracking Transparency."
+    },
+    {
+      "icon": "wifi-off",
+      "title": "Works offline",
+      "text": "Play without an internet connection. Only rewarded ads need a network."
+    }
+  ]
+}

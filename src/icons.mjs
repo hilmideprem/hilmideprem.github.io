@@ -44,6 +44,16 @@ const PATHS = {
     '<path d="M6 9.5l6 6 6-6"/>',
   sparkle:
     '<path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/>',
+  grid:
+    '<rect x="4" y="4" width="16" height="16" rx="3.2"/><path d="M4 9.4h16M4 14.6h16M9.4 4v16M14.6 4v16"/>',
+  star:
+    '<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/>',
+  bulb:
+    '<path d="M9.5 18h5"/><path d="M10.5 21h3"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3z"/>',
+  zap:
+    '<path d="M13 2.5L5 13.5h6L10 21.5l8-11h-6z"/>',
+  archive:
+    '<rect x="3.5" y="4" width="17" height="5" rx="1.6"/><path d="M5 9v9.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V9"/><path d="M10 13h4"/>',
 };
 
 export function icon(name, size = 20, className = "") {

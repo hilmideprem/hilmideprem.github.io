@@ -11,19 +11,19 @@
   },
   "highlights": [
     {
-      "icon": "device",
-      "title": "First key fact",
-      "text": "Short explanation of something users should know about the app."
+      "icon": "star",
+      "title": "First feature",
+      "text": "Short description of the first thing users will love about the app."
     },
     {
-      "icon": "shield",
-      "title": "Second key fact",
-      "text": "Replace these highlights with the details that matter for this app."
+      "icon": "grid",
+      "title": "Second feature",
+      "text": "Short description of another feature or benefit."
     },
     {
-      "icon": "user",
-      "title": "Third key fact",
-      "text": "Icons available: device, user, play, chart, shield, wifi-off, lock, scale, file, clock, mail."
+      "icon": "zap",
+      "title": "Third feature",
+      "text": "Replace these with the details that matter for this app."
     }
   ]
 }

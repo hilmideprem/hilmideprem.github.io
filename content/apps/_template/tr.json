@@ -11,19 +11,19 @@
   },
   "highlights": [
     {
-      "icon": "device",
-      "title": "İlk önemli bilgi",
-      "text": "Kullanıcıların uygulama hakkında bilmesi gereken bir noktanın kısa açıklaması."
+      "icon": "star",
+      "title": "İlk özellik",
+      "text": "Kullanıcıların uygulamada ilk seveceği şeyin kısa açıklaması."
     },
     {
-      "icon": "shield",
-      "title": "İkinci önemli bilgi",
+      "icon": "grid",
+      "title": "İkinci özellik",
+      "text": "Başka bir özelliğin ya da avantajın kısa açıklaması."
+    },
+    {
+      "icon": "zap",
+      "title": "Üçüncü özellik",
       "text": "Bu maddeleri uygulamaya özel bilgilerle değiştirin."
-    },
-    {
-      "icon": "user",
-      "title": "Üçüncü önemli bilgi",
-      "text": "Kullanılabilir simgeler: device, user, play, chart, shield, wifi-off, lock, scale, file, clock, mail."
     }
   ]
 }

@@ -3,42 +3,42 @@
   "heroLead": "A new math puzzle waiting for you every day.",
   "heroCta": "Explore CrossMath",
   "tagline": "A calm daily math crossword.",
-  "summary": "CrossMath is a free, offline arithmetic crossword for iOS. Each day a fresh puzzle is generated right on your device — no account, no server, no purchases. Just you, the numbers, and a streak worth protecting.",
-  "chips": ["iOS", "Free", "Rewarded ads", "No account"],
+  "summary": "CrossMath is a daily arithmetic crossword for iOS. Every day brings a fresh grid to fill at your own pace — earn stars, build your streak, and make numbers feel like play.",
+  "chips": ["iOS", "Free", "Daily puzzle"],
   "docs": {
-    "privacy": "What stays on your device, how optional rewarded ads work, and the choices you control.",
-    "terms": "The rules for playing CrossMath, from rewarded ads to Apple's Standard EULA."
+    "privacy": "How CrossMath handles your data.",
+    "terms": "The rules for using CrossMath."
   },
   "highlights": [
     {
-      "icon": "device",
-      "title": "Progress stays on your device",
-      "text": "Puzzles, stars, streaks and statistics are saved locally in the app's private storage."
+      "icon": "grid",
+      "title": "A new puzzle every day",
+      "text": "Each day brings a fresh grid to fill with the numbers in your tray."
     },
     {
-      "icon": "user",
-      "title": "No account, no sign-in",
-      "text": "Open the app and play. We never ask for your name, email, or phone number."
+      "icon": "star",
+      "title": "Three stars to earn",
+      "text": "Solve cleanly without mistakes or hints to collect all three."
     },
     {
-      "icon": "play",
-      "title": "Powered by optional rewarded ads",
-      "text": "Hints and archive unlocks are earned by choosing to watch a short ad — never by paying."
+      "icon": "bulb",
+      "title": "Hints when you're stuck",
+      "text": "Reveal a cell or highlight mistakes and keep going."
     },
     {
-      "icon": "chart",
-      "title": "No developer analytics",
-      "text": "We don't run our own analytics or crash-reporting SDKs on top of the game."
+      "icon": "zap",
+      "title": "Streaks worth keeping",
+      "text": "Play daily to grow your streak — and protect it when life gets busy."
     },
     {
-      "icon": "shield",
-      "title": "Tracking only with permission",
-      "text": "Your advertising identifier is used for personalized ads only if you allow it through iOS App Tracking Transparency."
+      "icon": "archive",
+      "title": "Recent days in the archive",
+      "text": "Missed a puzzle or want another go? Recent puzzles stay close at hand."
     },
     {
-      "icon": "wifi-off",
-      "title": "Works offline",
-      "text": "Play without an internet connection. Only rewarded ads need a network."
+      "icon": "moon",
+      "title": "Calm by design",
+      "text": "A minimalist dark board that keeps your focus on the numbers."
     }
   ]
 }

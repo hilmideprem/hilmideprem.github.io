@@ -3,42 +3,42 @@
   "heroLead": "Her gün sizi bekleyen yeni bir matematik bulmacası.",
   "heroCta": "CrossMath'i keşfet",
   "tagline": "Sakin bir günlük matematik bulmacası.",
-  "summary": "CrossMath, iOS için ücretsiz ve çevrimdışı çalışan bir aritmetik bulmacadır. Her gün cihazınızda yeni bir bulmaca oluşturulur — hesap yok, sunucu yok, satın alma yok. Sadece siz, sayılar ve korumaya değer bir seri.",
-  "chips": ["iOS", "Ücretsiz", "Ödüllü reklam", "Hesap yok"],
+  "summary": "CrossMath, iOS için günlük bir aritmetik bulmacadır. Her gün sizi yeni bir tahta bekler — yıldızlar kazanın, serinizi büyütün ve sayılarla keyifli vakit geçirin.",
+  "chips": ["iOS", "Ücretsiz", "Günlük bulmaca"],
   "docs": {
-    "privacy": "Cihazınızda nelerin kaldığı, isteğe bağlı ödüllü reklamların nasıl çalıştığı ve kontrolünüzdeki seçenekler.",
-    "terms": "Ödüllü reklamlardan Apple Standart EULA'ya kadar CrossMath oynama kuralları."
+    "privacy": "CrossMath'in verilerinizi nasıl işlediği.",
+    "terms": "CrossMath kullanım kuralları."
   },
   "highlights": [
     {
-      "icon": "device",
-      "title": "İlerlemeniz cihazınızda kalır",
-      "text": "Bulmacalar, yıldızlar, seriler ve istatistikler uygulamanın özel depolama alanında yerel olarak saklanır."
+      "icon": "grid",
+      "title": "Her gün yeni bir bulmaca",
+      "text": "Her gün tepsindeki sayıları yerleştireceğin yeni bir tahta."
     },
     {
-      "icon": "user",
-      "title": "Hesap yok, giriş yok",
-      "text": "Uygulamayı açın ve oynayın. Adınızı, e-postanızı veya telefon numaranızı hiçbir zaman istemeyiz."
+      "icon": "star",
+      "title": "Kazanılacak üç yıldız",
+      "text": "Hatasız ve ipucusuz çöz, üç yıldızı da topla."
     },
     {
-      "icon": "play",
-      "title": "İsteğe bağlı ödüllü reklamlarla finanse edilir",
-      "text": "İpuçları ve arşiv açılışları, ödeme yaparak değil, kısa bir reklam izlemeyi seçerek kazanılır."
+      "icon": "bulb",
+      "title": "Takılınca ipucu",
+      "text": "Bir hücreyi aç veya hataları vurgula, devam et."
     },
     {
-      "icon": "chart",
-      "title": "Geliştirici analitiği yok",
-      "text": "Oyunun üzerine kurulu kendi analitik veya çökme raporlama SDK'larımız yoktur."
+      "icon": "zap",
+      "title": "Korumaya değer seri",
+      "text": "Her gün oyna, serini büyüt — yoğun günlerde onu koru."
     },
     {
-      "icon": "shield",
-      "title": "İzleme yalnızca izinle",
-      "text": "Reklam tanımlayıcınız, kişiselleştirilmiş reklamlar için yalnızca iOS Uygulama İzleme Şeffaflığı üzerinden izin verirseniz kullanılır."
+      "icon": "archive",
+      "title": "Arşivde son günler",
+      "text": "Bir bulmacayı kaçırdın ya da tekrar oynamak mı istedin? Son günler elinin altında."
     },
     {
-      "icon": "wifi-off",
-      "title": "Çevrimdışı çalışır",
-      "text": "İnternet bağlantısı olmadan oynayın. Yalnızca ödüllü reklamlar ağ bağlantısına ihtiyaç duyar."
+      "icon": "moon",
+      "title": "Sade ve sakin tasarım",
+      "text": "Odağını sayılarda tutan minimalist bir tahta."
     }
   ]
 }

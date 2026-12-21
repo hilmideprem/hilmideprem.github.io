@@ -1,0 +1,16 @@
+{
+  "name": "app-legal-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website hosting privacy policies and terms of use for CrossMath and future apps.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/build.mjs && node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs",
+    "new:app": "node scripts/new-app.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

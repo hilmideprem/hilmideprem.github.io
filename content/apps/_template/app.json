@@ -1,0 +1,14 @@
+{
+  "slug": "{{slug}}",
+  "name": "{{appName}}",
+  "icon": "{{slug}}.svg",
+  "platforms": ["iOS"],
+  "status": "coming-soon",
+  "accent": "{{accent}}",
+  "order": {{order}},
+  "appStoreUrl": "",
+  "updated": {
+    "privacy": "{{date}}",
+    "terms": "{{date}}"
+  }
+}

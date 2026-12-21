@@ -1,0 +1,18 @@
+{
+  "name": {
+    "en": "App Developer",
+    "tr": "App Developer"
+  },
+  "developerName": {
+    "en": "App Developer",
+    "tr": "App Developer"
+  },
+  "contactEmail": "support@example.com",
+  "siteUrl": "",
+  "jurisdiction": {
+    "en": "the Republic of Türkiye",
+    "tr": "Türkiye Cumhuriyeti"
+  },
+  "languages": ["en", "tr"],
+  "defaultLanguage": "en"
+}

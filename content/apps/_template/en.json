@@ -1,0 +1,26 @@
+{
+  "tagline": "One-line description of {{appName}}.",
+  "summary": "Two or three sentences describing what {{appName}} does. This text appears on the app overview page and in app cards.",
+  "chips": ["iOS", "Free"],
+  "docs": {
+    "privacy": "Short description of what the privacy policy covers.",
+    "terms": "Short description of what the terms of use cover."
+  },
+  "highlights": [
+    {
+      "icon": "device",
+      "title": "First key fact",
+      "text": "Short explanation of something users should know about the app."
+    },
+    {
+      "icon": "shield",
+      "title": "Second key fact",
+      "text": "Replace these highlights with the details that matter for this app."
+    },
+    {
+      "icon": "user",
+      "title": "Third key fact",
+      "text": "Icons available: device, user, play, chart, shield, wifi-off, lock, scale, file, clock, mail."
+    }
+  ]
+}

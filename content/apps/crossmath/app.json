@@ -1,0 +1,14 @@
+{
+  "slug": "crossmath",
+  "name": "CrossMath",
+  "icon": "crossmath.svg",
+  "platforms": ["iOS"],
+  "status": "coming-soon",
+  "accent": "#3E54D3",
+  "order": 1,
+  "appStoreUrl": "",
+  "updated": {
+    "privacy": "2026-12-21",
+    "terms": "2026-12-21"
+  }
+}

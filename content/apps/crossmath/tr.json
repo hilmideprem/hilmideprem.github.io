@@ -1,0 +1,41 @@
+{
+  "tagline": "Sakin bir günlük matematik bulmacası.",
+  "summary": "CrossMath, iOS için ücretsiz ve çevrimdışı çalışan bir aritmetik bulmacadır. Her gün cihazınızda yeni bir bulmaca oluşturulur — hesap yok, sunucu yok, satın alma yok. Sadece siz, sayılar ve korumaya değer bir seri.",
+  "chips": ["iOS", "Ücretsiz", "Ödüllü reklam", "Hesap yok"],
+  "docs": {
+    "privacy": "Cihazınızda nelerin kaldığı, isteğe bağlı ödüllü reklamların nasıl çalıştığı ve kontrolünüzdeki seçenekler.",
+    "terms": "Ödüllü reklamlardan Apple Standart EULA'ya kadar CrossMath oynama kuralları."
+  },
+  "highlights": [
+    {
+      "icon": "device",
+      "title": "İlerlemeniz cihazınızda kalır",
+      "text": "Bulmacalar, yıldızlar, seriler ve istatistikler uygulamanın özel depolama alanında yerel olarak saklanır."
+    },
+    {
+      "icon": "user",
+      "title": "Hesap yok, giriş yok",
+      "text": "Uygulamayı açın ve oynayın. Adınızı, e-postanızı veya telefon numaranızı hiçbir zaman istemeyiz."
+    },
+    {
+      "icon": "play",
+      "title": "İsteğe bağlı ödüllü reklamlarla finanse edilir",
+      "text": "İpuçları ve arşiv açılışları, ödeme yaparak değil, kısa bir reklam izlemeyi seçerek kazanılır."
+    },
+    {
+      "icon": "chart",
+      "title": "Geliştirici analitiği yok",
+      "text": "Oyunun üzerine kurulu kendi analitik veya çökme raporlama SDK'larımız yoktur."
+    },
+    {
+      "icon": "shield",
+      "title": "İzleme yalnızca izinle",
+      "text": "Reklam tanımlayıcınız, kişiselleştirilmiş reklamlar için yalnızca iOS Uygulama İzleme Şeffaflığı üzerinden izin verirseniz kullanılır."
+    },
+    {
+      "icon": "wifi-off",
+      "title": "Çevrimdışı çalışır",
+      "text": "İnternet bağlantısı olmadan oynayın. Yalnızca ödüllü reklamlar ağ bağlantısına ihtiyaç duyar."
+    }
+  ]
+}

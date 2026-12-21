@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossMath — App Developer</title>
+<meta name="description" content="CrossMath, iOS için ücretsiz ve çevrimdışı çalışan bir aritmetik bulmacadır. Her gün cihazınızda yeni bir bulmaca oluşturulur — hesap yok, sunucu yok, satın alma yok. Sadece siz, sayılar ve korumaya değer bir seri.">
+<meta name="author" content="App Developer">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C0E13" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/styles.css">
+<script>(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-app">
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="../../" aria-label="App Developer — Ana sayfa">
+      <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="9" fill="var(--logo-bg)"/>
+  <rect x="7" y="7" width="8" height="8" rx="2.4" fill="#FFFFFF"/>
+  <rect x="17" y="7" width="8" height="8" rx="2.4" fill="#FFB74A"/>
+  <rect x="7" y="17" width="8" height="8" rx="2.4" fill="#6C7CFF"/>
+  <rect x="17" y="17" width="8" height="8" rx="2.4" fill="#FFFFFF" fill-opacity=".72"/>
+</svg>
+      <span class="brand__name">App Developer</span>
+    </a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="../../#apps">Uygulamalar</a>
+      <a href="mailto:support@example.com">İletişim</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Dil"><a class="lang-switch__item" href="../../../apps/crossmath/" hreflang="en" lang="en" aria-label="Türkçe oku">EN</a><span class="lang-switch__item is-active" aria-current="true" lang="tr">TR</span></div>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Koyu temayı aç/kapat" title="Koyu temayı aç/kapat">
+        <svg class="icon icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.5 4.5l1.6 1.6M17.9 17.9l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.5 19.5l1.6-1.6M17.9 6.1l1.6-1.6"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Sayfa yolu">
+      <a href="../../">Ana sayfa</a>
+      <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 6l6 6-6 6"/></svg>
+      <span aria-current="page">CrossMath</span>
+    </nav>
+
+    <header class="app-hero" style="--app-accent:#3E54D3">
+      <img class="app-icon app-icon--xl" src="../../../assets/icons/crossmath.svg" alt="" width="112" height="112">
+      <div class="app-hero__text">
+        <h1 class="app-hero__name">CrossMath</h1>
+        <p class="app-hero__tagline">Sakin bir günlük matematik bulmacası.</p>
+        <div class="chips"><span class="chip">iOS</span><span class="chip">Ücretsiz</span><span class="chip">Ödüllü reklam</span><span class="chip">Hesap yok</span></div>
+        
+      </div>
+    </header>
+    <p class="app-hero__summary">CrossMath, iOS için ücretsiz ve çevrimdışı çalışan bir aritmetik bulmacadır. Her gün cihazınızda yeni bir bulmaca oluşturulur — hesap yok, sunucu yok, satın alma yok. Sadece siz, sayılar ve korumaya değer bir seri.</p>
+  </div>
+
+  <section class="section section--docs" aria-labelledby="docs-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="docs-title">Gizlilik ve Koşullar</h2>
+        <p class="section-lead">Verilerinizin nasıl işlendiği ve uygulamayı kullanma kuralları.</p>
+      </div>
+      <div class="docs-grid" style="--app-accent:#3E54D3">
+        <a class="doc-card" href="privacy/">
+        <span class="doc-card__icon"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.4-2.9 8-7 10-4.1-2-7-5.6-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3 class="doc-card__title">Gizlilik Politikası</h3>
+        <p class="doc-card__text">Cihazınızda nelerin kaldığı, isteğe bağlı ödüllü reklamların nasıl çalıştığı ve kontrolünüzdeki seçenekler.</p>
+        <span class="doc-card__foot">
+          <span class="doc-card__meta"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Son güncelleme: 21 Aralık 2026 · 6 dk okuma</span></span>
+          <span class="doc-card__cta"><span>Oku</span><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15"/><path d="M13 5.5l6.5 6.5-6.5 6.5"/></svg></span>
+        </span>
+      </a>
+        <a class="doc-card" href="terms/">
+        <span class="doc-card__icon"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5v17"/><path d="M5 7h14"/><path d="M5 7l-2.6 5.6a3.1 3.1 0 0 0 5.2 0z"/><path d="M19 7l-2.6 5.6a3.1 3.1 0 0 0 5.2 0z"/><path d="M8 20.5h8"/></svg></span>
+        <h3 class="doc-card__title">Kullanım Koşulları</h3>
+        <p class="doc-card__text">Ödüllü reklamlardan Apple Standart EULA&#39;ya kadar CrossMath oynama kuralları.</p>
+        <span class="doc-card__foot">
+          <span class="doc-card__meta"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Son güncelleme: 21 Aralık 2026 · 7 dk okuma</span></span>
+          <span class="doc-card__cta"><span>Oku</span><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15"/><path d="M13 5.5l6.5 6.5-6.5 6.5"/></svg></span>
+        </span>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="glance-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="glance-title">Bir bakışta</h2>
+      </div>
+      <ul class="highlights-grid">
+        <li class="highlight">
+        <span class="icon-tile"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></span>
+        <h3>İlerlemeniz cihazınızda kalır</h3>
+        <p>Bulmacalar, yıldızlar, seriler ve istatistikler uygulamanın özel depolama alanında yerel olarak saklanır.</p>
+      </li>
+        <li class="highlight">
+        <span class="icon-tile"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.4 3.6-5 7-5s6.2 1.6 7 5"/></svg></span>
+        <h3>Hesap yok, giriş yok</h3>
+        <p>Uygulamayı açın ve oynayın. Adınızı, e-postanızı veya telefon numaranızı hiçbir zaman istemeyiz.</p>
+      </li>
+        <li class="highlight">
+        <span class="icon-tile"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg></span>
+        <h3>İsteğe bağlı ödüllü reklamlarla finanse edilir</h3>
+        <p>İpuçları ve arşiv açılışları, ödeme yaparak değil, kısa bir reklam izlemeyi seçerek kazanılır.</p>
+      </li>
+        <li class="highlight">
+        <span class="icon-tile"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+        <h3>Geliştirici analitiği yok</h3>
+        <p>Oyunun üzerine kurulu kendi analitik veya çökme raporlama SDK&#39;larımız yoktur.</p>
+      </li>
+        <li class="highlight">
+        <span class="icon-tile"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.4-2.9 8-7 10-4.1-2-7-5.6-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3>İzleme yalnızca izinle</h3>
+        <p>Reklam tanımlayıcınız, kişiselleştirilmiş reklamlar için yalnızca iOS Uygulama İzleme Şeffaflığı üzerinden izin verirseniz kullanılır.</p>
+      </li>
+        <li class="highlight">
+        <span class="icon-tile"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></span>
+        <h3>Çevrimdışı çalışır</h3>
+        <p>İnternet bağlantısı olmadan oynayın. Yalnızca ödüllü reklamlar ağ bağlantısına ihtiyaç duyar.</p>
+      </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="contact-band contact-band--compact">
+        <h2>CrossMath için yardıma mı ihtiyacınız var?</h2>
+        <p>Sorunuz mu var, geri bildirimde mi bulunmak istiyorsunuz ya da bir şey beklediğiniz gibi çalışmıyor mu? Bize e-posta gönderin, en kısa sürede dönüş yapalım.</p>
+        <a class="btn btn--primary" href="mailto:support@example.com"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 5.5 8-5.5"/></svg><span>Destek için yazın</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container site-footer__top">
+    <div class="site-footer__brand">
+      <a class="brand" href="../../">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="9" fill="var(--logo-bg)"/>
+  <rect x="7" y="7" width="8" height="8" rx="2.4" fill="#FFFFFF"/>
+  <rect x="17" y="7" width="8" height="8" rx="2.4" fill="#FFB74A"/>
+  <rect x="7" y="17" width="8" height="8" rx="2.4" fill="#6C7CFF"/>
+  <rect x="17" y="17" width="8" height="8" rx="2.4" fill="#FFFFFF" fill-opacity=".72"/>
+</svg>
+        <span class="brand__name">App Developer</span>
+      </a>
+      <p class="site-footer__blurb">iPhone ve iPad için özenle geliştirilmiş uygulamalar.</p>
+      <a class="footer-mail" href="mailto:support@example.com"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 5.5 8-5.5"/></svg><span>support@example.com</span></a>
+    </div>
+    <div class="site-footer__col">
+      <h2>Uygulamalar</h2>
+      <ul class="footer-apps">
+        <li class="footer-app">
+        <a class="footer-app__name" href="./">CrossMath</a>
+        <span class="footer-app__links">
+          <a href="privacy/">Gizlilik</a>
+          <span aria-hidden="true">·</span>
+          <a href="terms/">Koşullar</a>
+        </span>
+      </li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h2>İletişim</h2>
+      <ul class="footer-links">
+        <li><a href="mailto:support@example.com">support@example.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© 2026 App Developer. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+<script src="../../../assets/app.js" defer></script>
+</body>
+</html>

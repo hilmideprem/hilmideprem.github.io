@@ -1,0 +1,15 @@
+{
+  "slug": "colorsort",
+  "name": "ColorSort",
+  "icon": "colorsort.svg",
+  "platforms": ["iOS"],
+  "status": "coming-soon",
+  "featured": false,
+  "accent": "#0F8A7A",
+  "order": 2,
+  "appStoreUrl": "",
+  "updated": {
+    "privacy": "2026-12-21",
+    "terms": "2026-12-21"
+  }
+}

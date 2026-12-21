@@ -188,6 +188,7 @@ async function build() {
           jurisdiction: loc(site.jurisdiction, lang, def),
           appName: app.name,
           siteName: loc(site.name, lang, def),
+          siteUrl: (site.siteUrl || "").replace(/\/+$/, ""),
           lang,
           privacy: hrefBetween(legalOut, route.legal(lang, def, app.slug, "privacy")),
           terms: hrefBetween(legalOut, route.legal(lang, def, app.slug, "terms")),

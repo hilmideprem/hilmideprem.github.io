@@ -5,6 +5,7 @@ Birden fazla iOS uygulamasının **Gizlilik Politikası** ve **Kullanım Koşull
 | Uygulama | İngilizce | Türkçe |
 | --- | --- | --- |
 | **CrossMath** | `/apps/crossmath/privacy/` · `/apps/crossmath/terms/` | `/tr/apps/crossmath/privacy/` · `/tr/apps/crossmath/terms/` |
+| **ColorSort** | `/apps/colorsort/privacy/` · `/apps/colorsort/terms/` | `/tr/apps/colorsort/privacy/` · `/tr/apps/colorsort/terms/` |
 
 - **Bağımlılık yok:** Node 18+ dışında hiçbir paket gerekmez, derleme saniyeler sürer.
 - **Gizlilik dostu:** sitede çerez, analitik, harici yazı tipi veya izleme betiği yoktur (tema tercihi yalnızca tarayıcının `localStorage`'ında tutulur).
@@ -132,6 +133,7 @@ Belgeler sade bir Markdown alt kümesiyle yazılır (`src/markdown.mjs`):
 | `{{jurisdiction}}` | `site.json` → `jurisdiction` (geçerli dil) |
 | `{{appName}}` | Uygulamanın `name` değeri |
 | `{{siteName}}` | `site.json` → `name` (geçerli dil) |
+| `{{siteUrl}}` | `site.json` → `siteUrl` (sondaki `/` olmadan) |
 | `{{privacy}}`, `{{terms}}` | Aynı dildeki ilgili belgeye göreli bağlantı |
 | `{{app}}`, `{{home}}` | Uygulama genel bakışına / ana sayfaya göreli bağlantı |
 | `{{lang}}` | Geçerli dil kodu (`en`, `tr`) |

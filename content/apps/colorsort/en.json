@@ -1,0 +1,39 @@
+{
+  "heroTitle": "Sort the colors. Find your calm.",
+  "heroLead": "A relaxing tube-sorting puzzle you can play offline, one color at a time.",
+  "heroCta": "Explore ColorSort",
+  "tagline": "A relaxing tube-sorting puzzle.",
+  "summary": "ColorSort is a puzzle game about sorting colored liquids into tubes. Play offline at your own pace, undo a move or add a tube when you need a hand, and keep your progress right on your device — no account required.",
+  "chips": ["iOS", "Free", "Puzzle"],
+  "docs": {
+    "privacy": "How ColorSort handles your data.",
+    "terms": "The rules for using ColorSort."
+  },
+  "highlights": [
+    {
+      "icon": "grid",
+      "title": "Sort colors, one tube at a time",
+      "text": "Pour colored liquids between tubes until every tube holds a single color."
+    },
+    {
+      "icon": "bulb",
+      "title": "Undo, +1 Tube, Restart",
+      "text": "Take back a move, add an extra tube, or restart a level whenever you like."
+    },
+    {
+      "icon": "wifi-off",
+      "title": "Fully offline",
+      "text": "No connection needed — play whenever and wherever you like."
+    },
+    {
+      "icon": "shield",
+      "title": "Private by design",
+      "text": "No account, no analytics, and no real ads in the current version."
+    },
+    {
+      "icon": "device",
+      "title": "Progress stays with you",
+      "text": "Your game data is kept only on your device and is removed when you delete the app."
+    }
+  ]
+}

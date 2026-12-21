@@ -1,0 +1,39 @@
+{
+  "heroTitle": "Renkleri sıraya diz. Sakinliği bul.",
+  "heroLead": "Çevrimdışı oynayabileceğin, her seferinde bir rengi yerine koyduğun rahatlatıcı bir tüp sıralama bulmacası.",
+  "heroCta": "ColorSort'u keşfet",
+  "tagline": "Rahatlatıcı bir tüp sıralama bulmacası.",
+  "summary": "ColorSort, renkli sıvıları tüplerde sıralamaya dayalı bir bulmaca oyunudur. Çevrimdışı, kendi hızında oyna; takıldığında hamleni geri al veya yeni bir tüp ekle. İlerlemen cihazında kalır — hesap gerekmez.",
+  "chips": ["iOS", "Ücretsiz", "Bulmaca"],
+  "docs": {
+    "privacy": "ColorSort'un verilerinizi nasıl ele aldığı.",
+    "terms": "ColorSort kullanım kuralları."
+  },
+  "highlights": [
+    {
+      "icon": "grid",
+      "title": "Renkleri tüp tüp sırala",
+      "text": "Renkli sıvıları tüpler arasında taşı; her tüpte tek bir renk kalana kadar devam et."
+    },
+    {
+      "icon": "bulb",
+      "title": "Undo, +1 Tube, Restart",
+      "text": "Hamleni geri al, yeni bir tüp ekle ya da seviyeyi baştan başlat."
+    },
+    {
+      "icon": "wifi-off",
+      "title": "Tamamen çevrimdışı",
+      "text": "Bağlantı gerekmez — istediğin zaman, istediğin yerde oyna."
+    },
+    {
+      "icon": "shield",
+      "title": "Tasarımı gereği gizli",
+      "text": "Hesap yok, analitik yok; mevcut sürümde gerçek reklam da gösterilmez."
+    },
+    {
+      "icon": "device",
+      "title": "İlerlemen cihazında",
+      "text": "Oyun verilerin yalnızca cihazında tutulur ve uygulamayı sildiğinde kaldırılır."
+    }
+  ]
+}

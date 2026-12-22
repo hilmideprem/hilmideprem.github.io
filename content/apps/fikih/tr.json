@@ -1,0 +1,34 @@
+{
+  "heroTitle": "İslami sorularınıza yapay zekâ destekli rehber.",
+  "heroLead": "Kur'an ve Sünnet ışığında, mezhep görüşleriyle birlikte anlaşılır cevaplar.",
+  "heroCta": "Fıkıh Rehberi'ni keşfet",
+  "tagline": "Yapay zekâ destekli İslami bilgi asistanı.",
+  "summary": "Fıkıh Rehberi, fıkhi sorularınıza Kur'an, Sünnet ve dört mezhebin görüşleri ışığında yapay zekâ ile anlaşılır cevaplar sunar. Sorduğunuz soruları kaydedin ve dilediğiniz zaman tekrar okuyun; kaydettiğiniz sorular cihazınızda kalır.",
+  "chips": ["iOS", "Ücretsiz", "Yapay zekâ"],
+  "docs": {
+    "privacy": "Fıkıh Rehberi'nin verilerinizi nasıl ele aldığı.",
+    "terms": "Fıkıh Rehberi kullanım kuralları."
+  },
+  "highlights": [
+    {
+      "icon": "sparkle",
+      "title": "Yapay zekâ ile cevap",
+      "text": "Sorunuzu yazın; Kur'an, Sünnet ve mezhep görüşleri çerçevesinde düzenli bir cevap alın."
+    },
+    {
+      "icon": "archive",
+      "title": "Kaydedilen sorular",
+      "text": "Önemli cevapları kaydedin, sonra tekrar açıp okuyun."
+    },
+    {
+      "icon": "device",
+      "title": "Cihazınızda kalan geçmiş",
+      "text": "Kaydettiğiniz sorular ve cevaplar yalnızca cihazınızda saklanır."
+    },
+    {
+      "icon": "shield",
+      "title": "Hesap gerekmez",
+      "text": "Kayıt, oturum açma veya kişisel bilgi paylaşımı yoktur."
+    }
+  ]
+}

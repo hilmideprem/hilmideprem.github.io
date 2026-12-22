@@ -1,0 +1,15 @@
+{
+  "slug": "fikih",
+  "name": "Fıkıh Rehberi",
+  "icon": "fikih.png",
+  "platforms": ["iOS"],
+  "status": "coming-soon",
+  "featured": false,
+  "accent": "#4E7C4B",
+  "order": 3,
+  "appStoreUrl": "",
+  "updated": {
+    "privacy": "2026-12-22",
+    "terms": "2026-12-22"
+  }
+}

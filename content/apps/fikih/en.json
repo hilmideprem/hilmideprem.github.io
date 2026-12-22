@@ -1,0 +1,34 @@
+{
+  "heroTitle": "AI-assisted guidance for your Islamic questions.",
+  "heroLead": "Clear answers rooted in the Qur'an and Sunnah, with the views of the four schools of law.",
+  "heroCta": "Explore Fıkıh Rehberi",
+  "tagline": "An AI-assisted Islamic knowledge assistant.",
+  "summary": "Fıkıh Rehberi answers fiqh questions with the help of AI, drawing on the Qur'an, the Sunnah, and the views of the four Sunni schools of law. Save answers to revisit them later — your saved questions stay on your device.",
+  "chips": ["iOS", "Free", "AI-assisted"],
+  "docs": {
+    "privacy": "How Fıkıh Rehberi handles your data.",
+    "terms": "The rules for using Fıkıh Rehberi."
+  },
+  "highlights": [
+    {
+      "icon": "sparkle",
+      "title": "Answers powered by AI",
+      "text": "Type your question and receive a structured answer covering the Qur'an, the Sunnah, and scholarly views."
+    },
+    {
+      "icon": "archive",
+      "title": "Saved questions",
+      "text": "Bookmark important answers and come back to them whenever you like."
+    },
+    {
+      "icon": "device",
+      "title": "History stays on your device",
+      "text": "Questions and answers you save are stored only on your device."
+    },
+    {
+      "icon": "shield",
+      "title": "No account needed",
+      "text": "No sign-up, sign-in, or sharing of personal information required."
+    }
+  ]
+}

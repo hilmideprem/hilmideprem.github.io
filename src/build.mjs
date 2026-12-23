@@ -229,7 +229,12 @@ async function build() {
     await fs.writeFile(target, html, "utf8");
   }
 
-  // 5) robots.txt, sitemap.xml (only when siteUrl is configured), .nojekyll.
+  // 5) robots.txt, sitemap.xml (only when siteUrl is configured), app-ads.txt, .nojekyll.
+  const appAdsSrc = path.join(ROOT, "app-ads.txt");
+  if (await exists(appAdsSrc)) {
+    await fs.copyFile(appAdsSrc, path.join(DIST_DIR, "app-ads.txt"));
+  }
+
   const base = (site.siteUrl || "").replace(/\/+$/, "");
   const robots = ["User-agent: *", "Allow: /"];
   if (base) robots.push("", `Sitemap: ${base}/sitemap.xml`);

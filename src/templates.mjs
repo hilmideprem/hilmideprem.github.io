@@ -254,8 +254,10 @@ function appCard({ app, lang, site, ui, outFile }) {
 
   const chips = [
     ...app.platforms.map((p) => `<span class="chip">${esc(p)}</span>`),
-    app.status === "available" && app.appStoreUrl
-      ? `<span class="chip chip--ok">${esc(ui.onTheAppStore)}</span>`
+    app.status === "available"
+      ? app.appStoreUrl
+        ? `<span class="chip chip--ok">${esc(ui.onTheAppStore)}</span>`
+        : ""
       : `<span class="chip chip--soon">${esc(ui.comingSoon)}</span>`,
   ].join("");
 

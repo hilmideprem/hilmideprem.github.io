@@ -1,4 +1,4 @@
-> **Kısaca:** {{appName}}, iOS için ücretsiz, dokun–zıpla tarzı bir arcade oyunudur. En iyi skorunuz yalnızca cihazınızda saklanır. Uygulama, reklamları Google Mobile Ads (AdMob) üzerinden gösterir; bu SDK cihaz tanımlayıcıları, yaklaşık konum ve reklam etkileşimi verilerini işleyebilir ve iOS'ta App Tracking Transparency izni ister. Hesap, analitik, çökme raporlama SDK'sı veya uygulama içi satın alma yoktur.
+> **Kısaca:** {{appName}}, iOS için ücretsiz, dokun–zıpla tarzı bir arcade oyunudur. En iyi skorunuz yalnızca cihazınızda saklanır. Uygulama, reklamları Google Mobile Ads (AdMob) üzerinden gösterir; bu SDK cihaz tanımlayıcıları, yaklaşık konum ve reklam etkileşimi verilerini işleyebilir. AEA, Birleşik Krallık veya İsviçre'deyseniz Uygulama Google'ın onay formuyla rızanızı ister; iOS'ta ayrıca App Tracking Transparency izni ister. Hesap, analitik, çökme raporlama SDK'sı veya uygulama içi satın alma yoktur.
 
 ## 1. Biz kimiz
 
@@ -39,7 +39,9 @@ Google bu bilgileri reklam sunmak, performansını ölçmek, izin verdiğiniz du
 
 **Bize ulaşan bilgiler:** Google'dan kişisel verilerinizi almayız. Yalnızca gösterilen reklam sayısı ve tahmini kazanç gibi toplu veya tahmini raporları görebiliriz.
 
-**İzleme izni:** Uygulama iOS'ta ilk açılışında App Tracking Transparency (ATT) izni ister. İzlemeye izin verirseniz Google, daha ilgili ve kişiselleştirilmiş reklamlar sunmak ve bunları uygulamalar ve web siteleri genelinde ölçmek için IDFA'yı kullanabilir. Reddederseniz izlemeye izin verilmez ve reklamlar izleme amacıyla IDFA kullanılmadan istenir. Seçiminizi istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** bölümünden değiştirebilir, reklam tanımlayıcınızı **Ayarlar → Gizlilik ve Güvenlik → Apple Reklamcılığı** bölümünden sıfırlayabilir veya sınırlayabilirsiniz. Google reklam kişiselleştirmesini [Google Reklam Ayarları](https://adssettings.google.com) üzerinden yönetebilirsiniz.
+**AEA, Birleşik Krallık ve İsviçre'de rıza:** Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz Uygulama ilk açılışında, herhangi bir reklam istenmeden önce Google tarafından sağlanan bir onay formu (Google User Messaging Platform) gösterir. Rıza verebilir, reddedebilir ya da "Seçenekleri yönet" altında amaçları ve iş ortaklarını tek tek seçebilirsiniz. Seçiminiz cihazınızda saklanır ve IAB Şeffaflık ve Rıza Çerçevesi kapsamında bir rıza sinyali olarak Google'a ve reklam ortaklarına iletilir. Reddederseniz reklamlar yine gösterilebilir, ancak seçiminizin ve yasaların izin verdiği ölçüde sınırlı veya kişiselleştirilmemiş olur. Seçiminizi başlangıç ve oyun sonu ekranlarının üst köşesindeki gizlilik düğmesiyle (✋) istediğiniz zaman gözden geçirebilir veya değiştirebilirsiniz.
+
+**İzleme izni:** Uygulama iOS'ta ilk açılışında (onay formu gösteriliyorsa ondan sonra) App Tracking Transparency (ATT) izni ister. İzlemeye izin verirseniz Google, daha ilgili ve kişiselleştirilmiş reklamlar sunmak ve bunları uygulamalar ve web siteleri genelinde ölçmek için IDFA'yı kullanabilir. Reddederseniz izlemeye izin verilmez ve reklamlar izleme amacıyla IDFA kullanılmadan istenir. Seçiminizi istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** bölümünden değiştirebilir, reklam tanımlayıcınızı **Ayarlar → Gizlilik ve Güvenlik → Apple Reklamcılığı** bölümünden sıfırlayabilir veya sınırlayabilirsiniz. Google reklam kişiselleştirmesini [Google Reklam Ayarları](https://adssettings.google.com) üzerinden yönetebilirsiniz.
 
 Ayrıntılar için Google politikalarına bakın:
 
@@ -66,7 +68,7 @@ Bu web sitesi statik bir sitedir. Çerez, analitik veya izleme betiği kullanmaz
 
 Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz işleme faaliyetlerimiz şu dayanaklara dayanır:
 
-- **Rıza** (GDPR md. 6(1)(a)): gerekli olduğu durumlarda uygulamalar ve siteler arası izleme ya da kişiselleştirilmiş reklamcılık için; yalnızca iOS izleme istemi üzerinden izin verirseniz. Rızanızı iOS Ayarlar'dan istediğiniz zaman geri alabilirsiniz.
+- **Rıza** (GDPR md. 6(1)(a)): gerekli olduğu durumlarda cihazınızda bilgi saklanması ve bu bilgiye erişilmesi, kişiselleştirilmiş reklamcılık ve uygulamalar ya da siteler arası izleme için; yalnızca uygulama içi onay formunda (izleme için ayrıca iOS izleme isteminde) kabul ederseniz. Rızanızı Uygulamadaki gizlilik düğmesiyle (✋) istediğiniz zaman geri alabilir veya değiştirebilir, izlemeyi iOS Ayarlar'dan kapatabilirsiniz.
 - **Meşru menfaat** (GDPR md. 6(1)(f)): reklam sunmak, Uygulamayı güvenli ve çalışır tutmak, kötüye kullanım ve sahtekârlığı önlemek. Bu menfaatleri haklarınıza karşı dengelettik; aşağıda açıklandığı şekilde itiraz edebilirsiniz.
 - **Yasal yükümlülük** (GDPR md. 6(1)(c)): yürürlükteki hukuka uymamız gereken durumlar.
 

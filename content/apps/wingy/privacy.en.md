@@ -1,4 +1,4 @@
-> **In short:** {{appName}} is a free tap-to-fly arcade game for iOS. Your best score is stored only on your device. The App shows ads through Google Mobile Ads (AdMob), which may process device identifiers, approximate location and ad-interaction data, and asks for App Tracking Transparency permission on iOS. There are no accounts, no analytics, no crash-reporting SDKs and no in-app purchases.
+> **In short:** {{appName}} is a free tap-to-fly arcade game for iOS. Your best score is stored only on your device. The App shows ads through Google Mobile Ads (AdMob), which may process device identifiers, approximate location and ad-interaction data, asks for your consent through Google's consent form if you are in the EEA, UK or Switzerland, and asks for App Tracking Transparency permission on iOS. There are no accounts, no analytics, no crash-reporting SDKs and no in-app purchases.
 
 ## 1. Who we are
 
@@ -39,7 +39,9 @@ Google uses this information to deliver ads, measure their performance, personal
 
 **What we receive:** We do not receive your personal data from Google. We may see aggregate or estimated reports, such as how many ads were shown and estimated earnings.
 
-**Tracking permission:** On iOS, the App asks for App Tracking Transparency (ATT) permission the first time it starts. If you allow tracking, Google may use the IDFA to deliver more relevant, personalized ads and measure them across apps and websites. If you decline, tracking is not permitted and ads are requested without the IDFA for tracking purposes. You can change your choice at any time in **Settings → Privacy & Security → Tracking**, and you can reset or limit your advertising identifier in **Settings → Privacy & Security → Apple Advertising**. You can manage Google ad personalization at [Google Ad Settings](https://adssettings.google.com).
+**Consent in the EEA, UK and Switzerland:** If you are in the European Economic Area, the United Kingdom or Switzerland, the App shows a consent form provided by Google (the Google User Messaging Platform) when it first starts, before any ad is requested. You can consent, decline, or choose individual purposes and partners under "Manage options". Your choice is stored on your device and passed to Google and its ad partners as a consent signal under the IAB Transparency & Consent Framework. If you decline, ads may still be shown, but they are limited or non-personalized as your choice and the law allow. You can review or change your choice at any time with the privacy button (✋) shown in the top corner of the start and game-over screens.
+
+**Tracking permission:** On iOS, the App asks for App Tracking Transparency (ATT) permission the first time it starts (after the consent form, where it applies). If you allow tracking, Google may use the IDFA to deliver more relevant, personalized ads and measure them across apps and websites. If you decline, tracking is not permitted and ads are requested without the IDFA for tracking purposes. You can change your choice at any time in **Settings → Privacy & Security → Tracking**, and you can reset or limit your advertising identifier in **Settings → Privacy & Security → Apple Advertising**. You can manage Google ad personalization at [Google Ad Settings](https://adssettings.google.com).
 
 For details, see Google's policies:
 
@@ -66,7 +68,7 @@ This website is a static site. It does not use cookies, analytics or tracking sc
 
 If you are in the European Economic Area, the United Kingdom or Switzerland, our processing relies on:
 
-- **Consent** (Art. 6(1)(a) GDPR): for cross-app and cross-site tracking or personalized advertising where required, and only if you authorize it through the iOS tracking prompt. You can withdraw consent at any time in iOS Settings.
+- **Consent** (Art. 6(1)(a) GDPR): for storing and accessing information on your device, personalized advertising and cross-app or cross-site tracking where required, and only if you agree in the in-app consent form (and, for tracking, the iOS tracking prompt). You can withdraw or change your consent at any time with the privacy button (✋) in the App, and turn off tracking in iOS Settings.
 - **Legitimate interests** (Art. 6(1)(f) GDPR): delivering ads, keeping the App secure and functioning, and preventing abuse and fraud. We have balanced these interests against your rights, and you can object as described below.
 - **Legal obligation** (Art. 6(1)(c) GDPR): where we must comply with applicable law.
 

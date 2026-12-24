@@ -7,6 +7,7 @@ Birden fazla iOS uygulamasının **Gizlilik Politikası** ve **Kullanım Koşull
 | **CrossMath** | `/apps/crossmath/privacy/` · `/apps/crossmath/terms/` | `/tr/apps/crossmath/privacy/` · `/tr/apps/crossmath/terms/` |
 | **ColorSort** | `/apps/colorsort/privacy/` · `/apps/colorsort/terms/` | `/tr/apps/colorsort/privacy/` · `/tr/apps/colorsort/terms/` |
 | **Fıkıh Rehberi** | `/apps/fikih/privacy/` · `/apps/fikih/terms/` | `/tr/apps/fikih/privacy/` · `/tr/apps/fikih/terms/` |
+| **Wingy** | `/apps/wingy/privacy/` · `/apps/wingy/terms/` | `/tr/apps/wingy/privacy/` · `/tr/apps/wingy/terms/` |
 
 - **Bağımlılık yok:** Node 18+ dışında hiçbir paket gerekmez, derleme saniyeler sürer.
 - **Gizlilik dostu:** sitede çerez, analitik, harici yazı tipi veya izleme betiği yoktur (tema tercihi yalnızca tarayıcının `localStorage`'ında tutulur).

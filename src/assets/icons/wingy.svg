@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wingy">
+  <defs>
+    <linearGradient id="wg-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#090D26"/>
+      <stop offset="0.45" stop-color="#2B1757"/>
+      <stop offset="0.78" stop-color="#7B2D63"/>
+      <stop offset="1" stop-color="#E56B4E"/>
+    </linearGradient>
+    <radialGradient id="wg-glow" cx="0.5" cy="0.72" r="0.55">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#FF7B54" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FF7B54" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wg-pipe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9BF6FF"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#0B6E82"/>
+    </linearGradient>
+    <linearGradient id="wg-bird" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF4B8"/>
+      <stop offset="0.55" stop-color="#FFC53D"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+    <clipPath id="wg-clip"><rect x="16" y="16" width="480" height="480" rx="112"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#wg-clip)">
+    <rect width="512" height="512" fill="url(#wg-sky)"/>
+    <circle cx="256" cy="372" r="190" fill="url(#wg-glow)"/>
+    <path d="M0 446 Q128 398 256 440 T512 430 V512 H0 Z" fill="#241147"/>
+    <path d="M0 478 Q150 446 300 476 T512 466 V512 H0 Z" fill="#171033"/>
+
+    <rect x="356" y="112" width="92" height="92" rx="14" fill="url(#wg-pipe)"/>
+    <rect x="372" y="204" width="60" height="250" fill="url(#wg-pipe)"/>
+    <rect x="372" y="204" width="22" height="250" fill="#FFFFFF" fill-opacity="0.16"/>
+    <rect x="64" y="300" width="92" height="92" rx="14" fill="url(#wg-pipe)"/>
+    <rect x="80" y="80" width="60" height="220" fill="url(#wg-pipe)"/>
+    <rect x="80" y="80" width="22" height="220" fill="#FFFFFF" fill-opacity="0.16"/>
+
+    <g transform="rotate(-14 246 246)">
+      <path d="M170 246 C170 196 212 164 262 164 C318 164 356 198 356 246 C356 296 314 328 258 328 C206 328 170 296 170 246 Z" fill="url(#wg-bird)"/>
+      <path d="M206 240 C226 202 274 190 310 210 C286 236 244 254 206 240 Z" fill="#FFF4B8" fill-opacity="0.92"/>
+      <path d="M310 210 C296 232 268 248 236 250 C262 226 284 214 310 210 Z" fill="#D97706" fill-opacity="0.45"/>
+      <circle cx="298" cy="218" r="15" fill="#FFFFFF"/>
+      <circle cx="302" cy="218" r="8" fill="#1A1038"/>
+      <path d="M348 232 L396 246 L348 264 Z" fill="#FF7B54"/>
+      <path d="M190 286 C210 306 240 318 270 316 C244 330 208 322 190 286 Z" fill="#D97706" fill-opacity="0.55"/>
+    </g>
+  </g>
+
+  <rect x="18.5" y="18.5" width="475" height="475" rx="109.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3"/>
+</svg>

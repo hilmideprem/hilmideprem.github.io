@@ -1,0 +1,29 @@
+{
+  "heroTitle": "Tap, flap, and fly through the pipes.",
+  "heroLead": "A one-screen arcade challenge: tap to make the bird jump, dodge every pipe, and beat your best score.",
+  "heroCta": "Explore Wingy",
+  "tagline": "A one-screen tap-to-fly arcade game.",
+  "summary": "Wingy is a fast, simple arcade game for iOS. Tap to make the bird jump, fly through the gaps between pipes, and chase a new best score — with one optional ad-supported revive per run.",
+  "chips": ["iOS", "Free", "Arcade"],
+  "docs": {
+    "privacy": "How Wingy handles your data and ads.",
+    "terms": "The rules for using Wingy."
+  },
+  "highlights": [
+    {
+      "icon": "zap",
+      "title": "One-tap rhythm",
+      "text": "Tap anywhere to jump. Easy to learn, hard to master."
+    },
+    {
+      "icon": "star",
+      "title": "Chase your best",
+      "text": "Every pipe you pass adds to your score and pushes your local record higher."
+    },
+    {
+      "icon": "play",
+      "title": "One revive per run",
+      "text": "If you crash, watch an optional rewarded ad once per run to keep going with the same score."
+    }
+  ]
+}

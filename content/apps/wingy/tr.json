@@ -1,0 +1,29 @@
+{
+  "heroTitle": "Dokun, zıpla, borulardan uç.",
+  "heroLead": "Tek ekranlık arcade meydan okuması: kuşun zıplaması için dokun, her borudan kaç ve en iyi skorunu geç.",
+  "heroCta": "Wingy'i keşfet",
+  "tagline": "Tek ekranlı, dokun–zıpla arcade oyunu.",
+  "summary": "Wingy, iOS için hızlı ve sade bir arcade oyunudur. Kuşun zıplaması için dokun, borular arasındaki boşluklardan geç ve yeni bir en iyi skorun peşinden koş — koşu başına bir kez isteğe bağlı reklamlı devam hakkıyla.",
+  "chips": ["iOS", "Ücretsiz", "Arcade"],
+  "docs": {
+    "privacy": "Wingy'in verilerinizi ve reklamları nasıl işlediği.",
+    "terms": "Wingy kullanım kuralları."
+  },
+  "highlights": [
+    {
+      "icon": "zap",
+      "title": "Tek dokunuşluk ritim",
+      "text": "Zıplamak için herhangi bir yere dokun. Öğrenmesi kolay, ustalaşması zor."
+    },
+    {
+      "icon": "star",
+      "title": "En iyi skorunun peşinde",
+      "text": "Geçtiğin her boru skorunu artırır ve cihazındaki rekorunu yukarı taşır."
+    },
+    {
+      "icon": "play",
+      "title": "Koşu başına bir devam",
+      "text": "Çarparsan, aynı skorla devam etmek için koşu başına bir kez isteğe bağlı ödüllü reklam izleyebilirsin."
+    }
+  ]
+}

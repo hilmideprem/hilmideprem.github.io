@@ -1,0 +1,15 @@
+{
+  "slug": "wingy",
+  "name": "Wingy",
+  "icon": "wingy.svg",
+  "platforms": ["iOS"],
+  "status": "coming-soon",
+  "featured": false,
+  "accent": "#E56B4E",
+  "order": 4,
+  "appStoreUrl": "",
+  "updated": {
+    "privacy": "2026-12-24",
+    "terms": "2026-12-24"
+  }
+}

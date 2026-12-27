@@ -43,9 +43,11 @@ If you have enabled **Share iPhone Analytics** in iOS settings, Apple may provid
 
 ## 7. Advertising and tracking
 
-{{appName}} is free and supported by ads. The App uses **Google Mobile Ads (AdMob)**, a service provided by Google LLC, to show a banner ad at the bottom of the start and game-over screens. The banner is not shown during gameplay.
+{{appName}} is free and supported by ads. The App uses **Google Mobile Ads (AdMob)**, a service provided by Google LLC, to show two kinds of ads: an optional rewarded ad, which you can watch to get an extra life once per game, and a full-screen interstitial ad after every third game over. Ads are never shown during gameplay.
 
 When an ad is requested, the Google Mobile Ads SDK may automatically collect and process device identifiers (including the Identifier for Advertisers, IDFA, if you allow tracking), IP address and approximate location derived from it, device and app information, and ad interaction data such as impressions and clicks. Google uses this information to deliver and measure ads, prevent fraud, and personalize ads where permitted. We do not receive your personal data from Google; we may see aggregate reports, such as the number of ads shown.
+
+**Consent in the EEA, UK and Switzerland:** If you are in the European Economic Area, the United Kingdom or Switzerland, the App shows a consent form provided by Google (User Messaging Platform) before any ad is requested. You can choose whether to allow personalized ads, and you can change your choice at any time with the **Ad choices** button in the menu. If you decline, ads may still be shown, but they are not personalized.
 
 **Tracking permission:** Before ads are requested, the App asks for App Tracking Transparency (ATT) permission. If you allow tracking, Google may use the IDFA to show more relevant ads. If you decline, ads are still shown but are not personalized using the IDFA. You can change this at any time in **Settings → Privacy & Security → Tracking**, and manage Apple advertising settings in **Settings → Privacy & Security → Apple Advertising**. You can manage Google ad personalization at [Google Ad Settings](https://adssettings.google.com).
 

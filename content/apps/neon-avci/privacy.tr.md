@@ -43,9 +43,11 @@ iOS ayarlarında **iPhone Analizlerini Paylaş** seçeneğini etkinleştirdiysen
 
 ## 7. Reklam ve izleme
 
-{{appName}} reklam destekli ve ücretsizdir. Uygulama, başlangıç ve oyun sonu ekranlarının altında bir banner reklam göstermek için Google LLC'nin hizmeti olan **Google Mobile Ads (AdMob)**'u kullanır. Banner, oyun sırasında gösterilmez.
+{{appName}} reklam destekli ve ücretsizdir. Uygulama, başlangıç ve oyun sonu ekranlarının altında Google LLC'nin hizmeti olan **Google Mobile Ads (AdMob)** ile iki tür reklam gösterir: oyun başına bir kez, isteğinize bağlı olarak izleyip ekstra can kazanabileceğiniz ödüllü reklam ve her üç oyun sonunda bir tam ekran geçiş reklamı. Reklamlar oyun sırasında gösterilmez.
 
 Reklam istendiğinde Google Mobile Ads SDK'sı; cihaz tanımlayıcılarını (izin verdiğinizde Reklam Tanımlayıcısı IDFA dahil), IP adresinizi ve bundan türetilen yaklaşık konumu, cihaz ve uygulama bilgilerini ile reklam etkileşim verilerini (gösterim ve tıklama gibi) otomatik olarak toplayıp işleyebilir. Google bu bilgileri reklam sunmak ve ölçmek, dolandırıcılığı önlemek ve izin verildiğinde reklamları kişiselleştirmek için kullanır. Google'dan kişisel verilerinizi almayız; yalnızca gösterilen reklam sayısı gibi toplu raporları görebiliriz.
+
+**AB, İngiltere ve İsviçre'de rıza:** Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz, reklam istenmeden önce Google'ın (User Messaging Platform) sunduğu bir rıza formu gösterilir. Kişiselleştirilmiş reklama izin verip vermeyeceğinizi seçebilir ve tercihinizi istediğiniz zaman menüdeki **Reklam tercihleri** düğmesinden değiştirebilirsiniz. Reddederseniz reklamlar yine gösterilebilir ancak kişiselleştirilmez.
 
 **İzleme izni:** Reklam istenmeden önce Uygulama İzleme Şeffaflığı (ATT) izni istenir. İzleme izni verirseniz Google, daha ilgili reklamlar göstermek için IDFA'yı kullanabilir. Reddederseniz reklamlar yine gösterilir ancak IDFA ile kişiselleştirilmez. Bunu istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** yolundan değiştirebilirsiniz; Apple reklam ayarları için **Ayarlar → Gizlilik ve Güvenlik → Apple Reklamcılığı** yolunu kullanın. Google reklam kişiselleştirmesini [Google Reklam Ayarları](https://adssettings.google.com) üzerinden yönetebilirsiniz.
 

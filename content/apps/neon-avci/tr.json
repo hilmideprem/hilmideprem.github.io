@@ -1,0 +1,29 @@
+{
+  "heroTitle": "Neon dronları kendi odanda avla.",
+  "heroLead": "Telefonunu çevrene doğrult, sana doğru gelen parlayan hedefleri nişan al ve ateş et. Mayınlardan kaçın, altın küreleri yakala ve süre bitmeden kombo yap.",
+  "heroCta": "Neon Avcı'yı keşfet",
+  "tagline": "iPhone için artırılmış gerçeklik nişancı oyunu.",
+  "summary": "Neon Avcı odanı neon bir savaş alanına çevirir. Neon dronlar telefonuna doğru uçar; ekrandaki nişangâhla onlara nişan alır ve ateş edersin. Arka arkaya vurarak kombo çarpanını yükselt, nadir altın küreleri yakalayarak bonus puan kazan ve mayınlardan kaçın.",
+  "chips": ["iOS", "Ücretsiz", "AR"],
+  "docs": {
+    "privacy": "Neon Avcı kamerayı ve en yüksek skorunu nasıl kullanır.",
+    "terms": "Neon Avcı'yı kullanmanın kuralları."
+  },
+  "highlights": [
+    {
+      "icon": "sparkle",
+      "title": "Artırılmış gerçeklik",
+      "text": "Hedefler çevrenizdeki alanda belirir. Etrafına bakmak için telefonu hareket ettir ve onları avla."
+    },
+    {
+      "icon": "zap",
+      "title": "x5'e kadar kombo",
+      "text": "Arka arkaya vurarak çarpanını yükselt. Bir ıskalama çarpanı sıfırlar."
+    },
+    {
+      "icon": "shield",
+      "title": "Mayınlara dikkat",
+      "text": "Bazı hedefler mayındır. Birini vurursan ya da sana ulaşmasına izin verirsen can kaybedersin."
+    }
+  ]
+}

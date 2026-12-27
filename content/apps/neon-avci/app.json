@@ -1,0 +1,17 @@
+{
+  "slug": "neon-avci",
+  "name": "Neon Avcı",
+  "icon": "neon-avci.svg",
+  "platforms": [
+    "iOS"
+  ],
+  "status": "coming-soon",
+  "featured": false,
+  "accent": "#D9480F",
+  "order": 5,
+  "appStoreUrl": "",
+  "updated": {
+    "privacy": "2026-12-27",
+    "terms": "2026-12-27"
+  }
+}

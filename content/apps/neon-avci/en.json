@@ -1,0 +1,29 @@
+{
+  "heroTitle": "Hunt neon drones in your own room.",
+  "heroLead": "Point your phone, aim at the glowing targets coming toward you, and fire. Dodge the mines, catch the golden orbs, and build combos before the timer runs out.",
+  "heroCta": "Explore Neon Avcı",
+  "tagline": "An augmented reality shooter for iPhone.",
+  "summary": "Neon Avcı turns your room into a neon battlefield. Neon drones fly toward your phone, and you aim at them with the on-screen crosshair and fire. Chain hits for a combo multiplier, catch rare golden orbs for bonus points, and avoid the mines.",
+  "chips": ["iOS", "Free", "AR"],
+  "docs": {
+    "privacy": "How Neon Avcı handles your camera and your best score.",
+    "terms": "The rules for using Neon Avcı."
+  },
+  "highlights": [
+    {
+      "icon": "sparkle",
+      "title": "Augmented reality",
+      "text": "Targets appear in the space around you. Move the phone to look around and hunt them down."
+    },
+    {
+      "icon": "zap",
+      "title": "Combos up to x5",
+      "text": "Hit targets in a row to raise your multiplier. One miss resets it."
+    },
+    {
+      "icon": "shield",
+      "title": "Watch the mines",
+      "text": "Some targets are mines. Shoot one or let it reach you and you lose a life."
+    }
+  ]
+}

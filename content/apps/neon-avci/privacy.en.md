@@ -1,4 +1,4 @@
-> **In short:** {{appName}} does not collect, send or share personal information. It has no account, no ads, no analytics, no in-app purchases and no network features. The camera is used only on your device to show the game over the room around you, and nothing is recorded or uploaded. Your best score stays on your device.
+> **In short:** {{appName}} does not collect personal information for us. It shows ads through Google Mobile Ads (AdMob), which processes some information directly as described in section 7. It has no account, no analytics and no in-app purchases. The camera is used only on your device to show the game over the room around you, and nothing is recorded or uploaded. Your best score stays on your device.
 
 ## 1. Who we are
 
@@ -12,7 +12,7 @@ This policy explains what information the App processes and the choices you have
 
 {{appName}} does not require an account, has no sign-in, and does not run any server operated by us. We do not collect, store or receive your name, email address, contacts, photos, location, or any other personal information from the App.
 
-The App does not connect to the internet to send data about you, and it does not include third-party analytics, advertising or crash-reporting SDKs.
+Apart from the ad requests described in section 7, the App does not send data about you, and it does not include analytics or crash-reporting SDKs. Its only third-party SDK is Google Mobile Ads.
 
 ## 3. Camera and augmented reality
 
@@ -34,7 +34,8 @@ This information is generated and kept on your device. It is **not transmitted t
 
 - **Camera:** used for augmented reality, as described in section 3.
 - **Haptic feedback and sound effects:** generated on your device. The App does not use your microphone.
-- **Other permissions:** the App does not request access to location, contacts, photos, health, notifications or tracking.
+- **Tracking permission:** before showing ads, the App asks for App Tracking Transparency (ATT) permission, as described in section 7.
+- **Other permissions:** the App does not request access to location, contacts, photos, health or notifications.
 
 ## 6. Apple's diagnostics
 
@@ -42,11 +43,17 @@ If you have enabled **Share iPhone Analytics** in iOS settings, Apple may provid
 
 ## 7. Advertising and tracking
 
-{{appName}} does not show advertisements, does not track you across other apps and websites, and does not request App Tracking Transparency permission.
+{{appName}} is free and supported by ads. The App uses **Google Mobile Ads (AdMob)**, a service provided by Google LLC, to show a banner ad at the bottom of the start and game-over screens. The banner is not shown during gameplay.
+
+When an ad is requested, the Google Mobile Ads SDK may automatically collect and process device identifiers (including the Identifier for Advertisers, IDFA, if you allow tracking), IP address and approximate location derived from it, device and app information, and ad interaction data such as impressions and clicks. Google uses this information to deliver and measure ads, prevent fraud, and personalize ads where permitted. We do not receive your personal data from Google; we may see aggregate reports, such as the number of ads shown.
+
+**Tracking permission:** Before ads are requested, the App asks for App Tracking Transparency (ATT) permission. If you allow tracking, Google may use the IDFA to show more relevant ads. If you decline, ads are still shown but are not personalized using the IDFA. You can change this at any time in **Settings → Privacy & Security → Tracking**, and manage Apple advertising settings in **Settings → Privacy & Security → Apple Advertising**. You can manage Google ad personalization at [Google Ad Settings](https://adssettings.google.com).
+
+For details, see [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 ## 8. Data sharing and retention
 
-We do not sell, rent or share personal information, because we do not collect it. Your best score remains on your device until you delete the App.
+We do not sell, rent or share personal information. Google may process ad-related data as described in section 7. Your best score remains on your device until you delete the App.
 
 ## 9. Your rights
 

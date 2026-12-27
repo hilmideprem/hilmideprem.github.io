@@ -1,4 +1,4 @@
-> **Kısaca:** {{appName}} kişisel bilgi toplamaz, göndermez veya paylaşmaz. Hesap, reklam, analitik, uygulama içi satın alma ve ağ özelliği yoktur. Kamera yalnızca cihazınızda, çevrenizin üzerine oyunu çizmek için kullanılır; hiçbir görüntü kaydedilmez veya yüklenmez. En yüksek skorunuz cihazınızda kalır.
+> **Kısaca:** {{appName}} bizim için kişisel bilgi toplamaz. Reklamları Google Mobile Ads (AdMob) gösterir; bu hizmet 7. bölümde açıklanan bazı bilgileri doğrudan işler. Hesap, analitik ve uygulama içi satın alma yoktur. Kamera yalnızca cihazınızda, çevrenizin üzerine oyunu çizmek için kullanılır; hiçbir görüntü kaydedilmez veya yüklenmez. En yüksek skorunuz cihazınızda kalır.
 
 ## 1. Biz kimiz
 
@@ -12,7 +12,7 @@ Bu politika Uygulamanın hangi bilgileri işlediğini ve sizin hangi seçenekler
 
 {{appName}} hesap gerektirmez, oturum açma özelliği yoktur ve bizim işlettiğimiz bir sunucu kullanmaz. Uygulamadan adınızı, e-posta adresinizi, kişilerinizi, fotoğraflarınızı, konumunuzu veya başka herhangi bir kişisel bilgiyi toplamaz, saklamaz veya almayız.
 
-Uygulama hakkınızda veri göndermek için internete bağlanmaz. Üçüncü taraf analitik, reklam veya çökme raporlama SDK'ları içermez.
+7. bölümde açıklanan reklam istekleri dışında Uygulama hakkınızda veri göndermez. Analitik veya çökme raporlama SDK'ları içermez. Tek üçüncü taraf SDK'sı Google Mobile Ads'tir.
 
 ## 3. Kamera ve artırılmış gerçeklik
 
@@ -34,7 +34,8 @@ Bu bilgi cihazınızda oluşturulur ve tutulur. **Bize gönderilmez**; biz bu bi
 
 - **Kamera:** 3. bölümde açıklandığı gibi artırılmış gerçeklik için kullanılır.
 - **Titreşim geri bildirimi ve ses efektleri:** cihazınızda üretilir. Uygulama mikrofonunuzu kullanmaz.
-- **Diğer izinler:** Uygulama konum, kişiler, fotoğraflar, sağlık verileri, bildirimler veya izleme için izin istemez.
+- **İzleme izni:** Reklam göstermeden önce Uygulama İzleme Şeffaflığı (ATT) izni istenir; ayrıntılar 7. bölümde.
+- **Diğer izinler:** Uygulama konum, kişiler, fotoğraflar, sağlık verileri veya bildirimler için izin istemez.
 
 ## 6. Apple tanılama verileri
 
@@ -42,11 +43,17 @@ iOS ayarlarında **iPhone Analizlerini Paylaş** seçeneğini etkinleştirdiysen
 
 ## 7. Reklam ve izleme
 
-{{appName}} reklam göstermez, diğer uygulamalarda ve web sitelerinde sizi izlemez ve Uygulama İzleme Şeffaflığı (ATT) izni istemez.
+{{appName}} reklam destekli ve ücretsizdir. Uygulama, başlangıç ve oyun sonu ekranlarının altında bir banner reklam göstermek için Google LLC'nin hizmeti olan **Google Mobile Ads (AdMob)**'u kullanır. Banner, oyun sırasında gösterilmez.
+
+Reklam istendiğinde Google Mobile Ads SDK'sı; cihaz tanımlayıcılarını (izin verdiğinizde Reklam Tanımlayıcısı IDFA dahil), IP adresinizi ve bundan türetilen yaklaşık konumu, cihaz ve uygulama bilgilerini ile reklam etkileşim verilerini (gösterim ve tıklama gibi) otomatik olarak toplayıp işleyebilir. Google bu bilgileri reklam sunmak ve ölçmek, dolandırıcılığı önlemek ve izin verildiğinde reklamları kişiselleştirmek için kullanır. Google'dan kişisel verilerinizi almayız; yalnızca gösterilen reklam sayısı gibi toplu raporları görebiliriz.
+
+**İzleme izni:** Reklam istenmeden önce Uygulama İzleme Şeffaflığı (ATT) izni istenir. İzleme izni verirseniz Google, daha ilgili reklamlar göstermek için IDFA'yı kullanabilir. Reddederseniz reklamlar yine gösterilir ancak IDFA ile kişiselleştirilmez. Bunu istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** yolundan değiştirebilirsiniz; Apple reklam ayarları için **Ayarlar → Gizlilik ve Güvenlik → Apple Reklamcılığı** yolunu kullanın. Google reklam kişiselleştirmesini [Google Reklam Ayarları](https://adssettings.google.com) üzerinden yönetebilirsiniz.
+
+Ayrıntılar için [Google Gizlilik Politikası](https://policies.google.com/privacy) ve [Google'ın hizmetlerini kullanan site veya uygulamalardan elde ettiği bilgileri kullanma biçimi](https://policies.google.com/technologies/partner-sites) sayfalarına bakın.
 
 ## 8. Veri paylaşımı ve saklama
 
-Kişisel bilgi toplamadığımız için bunları satmaz, kiralamaz veya paylaşmayız. En yüksek skorunuz, Uygulamayı silene kadar cihazınızda kalır.
+Kişisel bilgi satmaz, kiralamaz veya paylaşmayız. Google, reklamlarla ilgili verileri 7. bölümde açıklandığı şekilde işleyebilir. En yüksek skorunuz, Uygulamayı silene kadar cihazınızda kalır.
 
 ## 9. Haklarınız
 

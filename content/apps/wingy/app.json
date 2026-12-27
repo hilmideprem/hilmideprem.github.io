@@ -2,12 +2,14 @@
   "slug": "wingy",
   "name": "Wingy",
   "icon": "wingy.svg",
-  "platforms": ["iOS"],
-  "status": "coming-soon",
+  "platforms": [
+    "iOS"
+  ],
+  "status": "available",
   "featured": false,
   "accent": "#E56B4E",
   "order": 4,
-  "appStoreUrl": "",
+  "appStoreUrl": "https://apps.apple.com/tr/app/wingyy/id6851690718",
   "updated": {
     "privacy": "2026-12-24",
     "terms": "2026-12-24"

@@ -1,0 +1,15 @@
+{
+  "slug": "mycar",
+  "name": "Araç Muayene",
+  "icon": "mycar.png",
+  "platforms": ["iOS"],
+  "status": "coming-soon",
+  "featured": false,
+  "accent": "#1C7ED6",
+  "order": 6,
+  "appStoreUrl": "",
+  "updated": {
+    "privacy": "2027-01-02",
+    "terms": "2027-01-02"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "heroTitle": "Never miss an inspection, insurance or service date again.",
+  "heroLead": "Keep every vehicle's inspection, insurance, kasko, maintenance and other due dates in one place, with local reminders before each one.",
+  "heroCta": "Explore Araç Muayene",
+  "tagline": "Vehicle due-date reminders for inspection, insurance and service.",
+  "summary": "Araç Muayene keeps track of the dates your vehicles need: inspection, traffic insurance and kasko, maintenance, tire change, emission test and more. It sends local notifications before each date and stores everything on your device. No account is needed.",
+  "chips": ["iOS", "Free", "Offline"],
+  "docs": {
+    "privacy": "What Araç Muayene stores on your device and what it does not send anywhere.",
+    "terms": "Rules for using Araç Muayene and the limits of its reminders."
+  },
+  "highlights": [
+    {
+      "icon": "grid",
+      "title": "All your vehicles",
+      "text": "Add cars and motorcycles with Turkish plates, model year and odometer reading."
+    },
+    {
+      "icon": "clock",
+      "title": "Reminders before each date",
+      "text": "Choose how many days before, and the notification time, for every reminder."
+    },
+    {
+      "icon": "shield",
+      "title": "Policies and kasko",
+      "text": "Track insurance and kasko end dates, renew them in one step and call the insurer or agency from the app."
+    },
+    {
+      "icon": "archive",
+      "title": "Maintenance and inspection records",
+      "text": "Log service visits and inspections, with the next due date for each."
+    },
+    {
+      "icon": "device",
+      "title": "Stays on your device",
+      "text": "No account, no server and no ads. Your data stays on your iPhone or iPad."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "heroTitle": "Muayene, sigorta ve bakım tarihlerini bir daha kaçırma.",
+  "heroLead": "Her aracın muayene, sigorta, kasko, bakım ve diğer son tarihlerini tek yerde tut; her biri için cihazında hatırlatıcı al.",
+  "heroCta": "Araç Muayene'yi keşfet",
+  "tagline": "Muayene, sigorta ve bakım için araç tarih hatırlatıcısı.",
+  "summary": "Araç Muayene, araçlarının ihtiyaç duyduğu tarihleri takip eder: muayene, trafik sigortası ve kasko, bakım, lastik değişimi, egzoz muayenesi ve daha fazlası. Her tarihten önce cihazında yerel bildirim gönderir ve tüm verileri cihazında saklar. Hesap gerekmez.",
+  "chips": ["iOS", "Ücretsiz", "Çevrimdışı"],
+  "docs": {
+    "privacy": "Araç Muayene'nin cihazında ne sakladığı ve nereye göndermediği.",
+    "terms": "Araç Muayene'yi kullanma kuralları ve hatırlatıcılarının sınırları."
+  },
+  "highlights": [
+    {
+      "icon": "grid",
+      "title": "Tüm araçların",
+      "text": "Türk plakası, model yılı ve kilometre bilgisiyle araba ve motosiklet ekle."
+    },
+    {
+      "icon": "clock",
+      "title": "Her tarihten önce hatırlatma",
+      "text": "Her hatırlatıcı için kaç gün önce ve hangi saatte bildirim gelsin, sen seç."
+    },
+    {
+      "icon": "shield",
+      "title": "Poliçe ve kasko",
+      "text": "Sigorta ve kasko bitiş tarihlerini takip et, tek adımda yenile, sigorta şirketini ya da acenteyi uygulamadan ara."
+    },
+    {
+      "icon": "archive",
+      "title": "Bakım ve muayene kayıtları",
+      "text": "Servis ziyaretlerini ve muayeneleri, her biri için bir sonraki tarihle birlikte kaydet."
+    },
+    {
+      "icon": "device",
+      "title": "Cihazında kalır",
+      "text": "Hesap yok, sunucu yok, reklam yok. Verilerin iPhone'unda ya da iPad'inde kalır."
+    }
+  ]
+}
